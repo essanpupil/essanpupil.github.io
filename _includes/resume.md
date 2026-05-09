@@ -1,7 +1,7 @@
 # Ikhsan Noor Rosyidin
 
-**Platform Engineer**
-Tangerang Selatan, Indonesia
+**Platform Engineer**  
+Tangerang Selatan, Indonesia  
 [ikhsan.rosyidin@gmail.com](mailto:ikhsan.rosyidin@gmail.com) | [linkedin.com/in/essanpupil](https://linkedin.com/in/essanpupil) | [github.com/essanpupil](https://github.com/essanpupil)
 
 ---
@@ -33,7 +33,6 @@ August 2025 – March 2026 | Singapore, Remote
 * **Security:** Bypassed strict client firewalls via ngrok secure tunnels and configured inter-node NAT. Managed encrypted secrets with Bitnami Sealed Secrets.
 
 ## **Traveloka Indonesia (traveloka.com) | Site Reliability Engineer**
-
 July 2020 – August 2025 | Jakarta, On-site
 
 * **Cost Optimization (FinOps):** Led AWS FinOps initiatives, cutting monthly compute costs by \~30% through scalable infrastructure utilizing EC2 Spot Instances and Auto Scaling Groups (ASG).
@@ -42,7 +41,6 @@ July 2020 – August 2025 | Jakarta, On-site
 * **Security:** Enforced strict security perimeters utilizing AWS WAF, Amazon GuardDuty, and AWS Security Hub for continuous threat detection. Strictly defined AWS IAM roles to guarantee least-privilege access across 100+ multi-tenant accounts.
 
 ## **Vidio Dot Com (vidio.com) | DevOps Engineer**
-
 July 2019 – July 2020 | Jakarta, On-site
 
 * **Cost Optimization:** Migrated large-scale infrastructure from AWS to GCP, reducing billing by \~30% via rightsized workloads and GCP preemptible instances.
@@ -52,7 +50,6 @@ July 2019 – July 2020 | Jakarta, On-site
 * **Reliability:** Integrated metrics to Datadog and logs to a centralized ELK stack for full-stack visibility. Facilitated major incident root cause analysis and blameless post-mortems, drastically reducing MTTR and avoiding recurring outages.
 
 ## **Aplikasi Pesan Indonesia \- BBM | DevOps Engineer**
-
 November 2018 – July 2019 | Jakarta, On-site
 
 * **Performance Efficiency:** Engineered highly scalable data restoration pipelines via Jenkins, Python, and GCP Dataflow to process continuous Pub/Sub live messaging and Parquet files into Elasticsearch.
@@ -60,7 +57,6 @@ November 2018 – July 2019 | Jakarta, On-site
 * **Observability & Reliability:** Managed ELK/Datadog monitoring for massive Elasticsearch clusters. Authored comprehensive design docs and critical runbooks, participated in 24/7 on-call rotations, and executed blameless post-mortems.
 
 ## **Jublia (jublia.com) | Software Engineer**
-
 February 2018 – November 2018 | Singapore, Remote
 
 * **Software Architecture:** Engineered a custom Python dispatcher for dynamic URL mapping to Flask micro-applications. Modernized and maintained monolithic PHP web applications, eventually executing a phased migration to Flask and a core Python 2 to Python 3 upgrade.
@@ -69,15 +65,15 @@ February 2018 – November 2018 | Singapore, Remote
 * **Mentorship:** Mentored engineers on Python and CI/CD best practices to improve the long-term health of the system.
 
 ## **Lewatmana Pandu Lalulintas (lewatmana.com) | Software Engineer**
-
 March 2015 – September 2017 | Jakarta, On-site
 
 * **Operational Excellence:** Authored pytest and Selenium browser tests, executed via GitLab CI. Automated background processes with Bash and standardized local workflows with Vagrant.
 * **Database Scalability:** Resolved critical PostgreSQL maximum row limitations by changing to another field type and synchronizing the ORM table declaration, ensuring continuous traffic data ingestion without downtime.
 * **Data Ingestion & ETL:** Architected Python data ingestion pipelines to automate the bulk import of legacy .xls files directly into PostgreSQL, dynamically resolving inconsistent file encodings and regional localization formats.
+* Update Django application to handle multiple different timezone and handle daylight saving time.
+* Configure server and django application log monitoring using nagios with plugin check_log.
 
 ## **Noosc Global (noosc.co.id) | Security Analyst**
-
 November 2012 – October 2014 | Jakarta, On-site
 
 * **Security:** Monitored and maintained AlienVault Open Source SIEM. Integrated logs from security and network appliances such as Snort and F5 Firewalls into the SIEM ecosystem for threat detection analysis.
