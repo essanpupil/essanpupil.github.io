@@ -8,86 +8,91 @@ Tangerang Selatan, Indonesia
 
 Over 13 years of cross-functional experience spanning infrastructure architecture, software engineering, and cybersecurity.
 Proven track record of greenfield engineering, designing fault-tolerant, multi-cloud (AWS, GCP), and on-premise ecosystems from scratch.
-Leveraging a strong software engineering background to deliver code heavy, scalable Infrastructure as Code (IaC) solutions and bespoke third party integrations.
-Adept at driving regional high availability, enforcing rigorous security automation, and implementing self-service Business Continuity Planning (BCP) across high-traffic, multi-tenant global platforms.
+Leveraging a strong software engineering background to build Internal Developer Platforms (IDP) and deliver code-heavy, scalable Infrastructure as Code (IaC) solutions that drive developer self-service and accelerate engineering velocity.
+Adept at enforcing rigorous security automation and implementing self-service Business Continuity Planning (BCP) across high-traffic, multi-tenant global environments.
 
 ## Technical Skills
 
 * **Cloud & On-Premise Infrastructure:** AWS (EKS, ECS, EC2, Lambda, DynamoDB, S3, VPC, IAM), GCP (Compute Engine, GKE, Dataflow), Bare-metal/On-Premise (Ubuntu/Linux Servers).
-* **Content Delivery & Caching:** AWS CloudFront, Akamai CDN, Varnish Cache.
+* **Content Delivery & Caching:** AWS CloudFront, Akamai CDN, Google CDN, Varnish Cache.
 * **Networking & Edge Security:** AWS WAF, GCP Cloud Armor, ngrok.
 * **Containerization & Orchestration:** Kubernetes (AWS EKS, K3s), Helm, Docker.
 * **Infrastructure as Code & Configuration:** Terraform, CloudFormation, Terragrunt, Ansible.
-* **Continuous Integration & Delivery (CI/CD):** ArgoCD (GitOps), GitHub Actions, GitLab CI, AWS CodePipeline, AWS CodeBuild, Jenkins.
-* **Workflow Automation & RPA:** Apache Airflow, UiPath, Automated Testing (Selenium/WebDriver, pytest, unittest).
-* **Observability & Monitoring:** Datadog, CloudWatch, Prometheus, Grafana, Loki, Tempo, ELK Stack, Nagios.
-* **Reliability Engineering:** Incident Management, SLOs, SLIs, Error Budgets, Chaos Engineering (AWS FIS), Disaster Recovery (DR), High Availability Architecture, SLA Management.
+* **Reliability Engineering:** Incident Management, SLOs, SLIs, Error Budgets, Chaos Engineering (AWS FIS), Disaster Recovery (DR), High Availability Architecture, SLA Management, Opsgenie.
+* **Continuous Integration & Delivery (CI/CD):** Spinnaker, ArgoCD (GitOps), GitHub Actions, GitLab CI, AWS CodePipeline, AWS CodeBuild, Jenkins.
+* **Workflow Automation & RPA:** Apache Airflow, UiPath, Automated Testing (Selenium/WebDriver, pytest, unittest), Cronjobs.
+* **Observability & Monitoring:** Datadog, CloudWatch, AWS X-Ray, Prometheus, Grafana, Loki, Tempo, ELK Stack, Nagios, Cacti.
 * **Security & Governance:** Cloud IAM, Bitnami Sealed Secrets, AWS WAF, GCP Cloud Armor, AlienVault OSSIM.
 * **Software Engineering & Backend:** Django, Flask, Ruby on Rails.
 * **Scripting:** Python, Bash, SQL.
-* **Databases & Storage:** PostgreSQL, MySQL, Pgcat, Longhorn, AWS S3.
-* **Storage & Data Formats:** Longhorn (Block Storage), NFS, Parquet.
+* **Databases & Storage:** PostgreSQL, MySQL, Pgcat, SkyTools, Longhorn, AWS S3, NFS.
 
 ## Professional Experience
 
 ### Ailytics (ailytics.ai) | Senior DevOps & Cloud Engineer | August 2025 – March 2026 | Singapore, Remote
 
-Ailytics is a growing B2B AI video analytics startup. As a Senior DevOps Engineer, I architected the critical infrastructure required to run their Kubernetes-based platform.
-* **Reliability:** Engineered highly available deployment strategies across cloud (AWS EKS) and on-premise (K3s on Ubuntu Servers) environments. Authored Terraform modules and Ansible playbooks to orchestrate K3s deployments across 5 bare-metal client servers. Architected distributed block storage using Longhorn.
-* **Operational Excellence:** Architected a comprehensive cloud-native observability ecosystem (Prometheus, Grafana, Loki, Tempo) to accelerate MTTR. Refactored legacy Helm charts and implemented ArgoCD to establish GitOps-based continuous delivery, accelerating deployment times by ~40%.
-* **Performance Efficiency:** Accelerated global content delivery and reduced application latency by implementing AWS CloudFront. Optimized PostgreSQL database performance utilizing Pgcat connection poolers for high-concurrency traffic.
-* **Security:** Resolved strict client firewall constraints by deploying ngrok secure tunnels and configuring inter-node NAT via Ansible. Implemented encrypted secret management via Bitnami Sealed Secrets within Helm deployments.
+*Ailytics is a growing B2B AI video analytics startup. As a Senior DevOps Engineer, I architected the critical infrastructure required to run their Kubernetes-based platform.*
+
+* **Reliability & Hybrid Architecture:** Engineered highly available multi-environment architectures, utilizing Terraform to provision modular AWS infrastructure (EKS, RDS, ElastiCache, IAM) and Ansible to automate on-premise Kubernetes (K3s) deployments. Decreased bare-metal setup time by 50% across client servers and architected distributed block storage via Longhorn.
+* **Developer Velocity & GitOps:** Authored GitHub Action workflows to enforce strict versioning and implemented ArgoCD to establish automated GitOps continuous delivery. Refactored legacy Helm charts to eliminate technical debt, reducing deployment latency by 50%.
+* **Observability & Telemetry:** Built a comprehensive cloud-native observability ecosystem (Prometheus, Grafana, Loki, Tempo) to accelerate MTTR and provide deep platform visibility.
+* **Cost Optimization & Performance:** Achieved a 30% reduction in database operational costs by implementing a PostgreSQL proxy solution (Pgcat) that enabled Django applications to dynamically split read/write traffic across cost-effective instances. Accelerated global content delivery and reduced application latency by implementing AWS CloudFront.
+* **Security Automation:** Resolved strict client firewall constraints by deploying ngrok secure tunnels and configuring inter-node NAT via Ansible. Implemented encrypted secret management via Bitnami Sealed Secrets within Helm deployments.
 
 ### Traveloka Indonesia (traveloka.com) | Site Reliability Engineer | July 2020 – August 2025 | Jakarta, On-site
 
-Traveloka is Southeast Asia’s leading lifestyle superapp and a tech unicorn operating at massive enterprise scale, processing highly volatile booking and financial traffic for millions of users.
-* **Cost Optimization:** Orchestrated enterprise AWS FinOps initiatives, reducing monthly compute expenditure by ~30%, by architecting scalable infrastructure utilizing AWS EC2 Spot Instances and Auto Scaling Groups (ASG). Debugged complex cost anomalies and implemented strict billing alerts.
-* **Operational Excellence:** Upgraded the IaC ecosystem by implementing Terragrunt over 50 existing Terraform modules. Engineered automated CI/CD pipelines using AWS CodeBuild, CodePipeline, and GitHub Actions. Deployed UiPath (RPA) infrastructure on Windows Server to automate legacy partner workflows.
-* **Reliability:** Participated in a high-stakes 24/7 on-call rotation for business-critical travel services, triaging production incidents and maintaining strict SLAs. Designed Disaster Recovery (DR) plans and implemented Datadog for real-time monitoring across ECS and RDS.
-* **Security:** Implemented security perimeters by deploying AWS WAF across all public-facing endpoints. Designed and enforced strict AWS IAM roles and policies to guarantee least-privilege access controls across more than 100 multi-tenant accounts.
+*Traveloka is Southeast Asia’s leading lifestyle superapp and a tech unicorn operating at massive enterprise scale, processing highly volatile booking traffic for millions of users.*
+
+* **SRE Skillset Application & Reliability:** Defined and managed strict SLOs, SLIs, and Error Budgets for mission-critical travel systems. Participated in 24/7 on-call rotation utilizing robust incident management protocols to maintain strict SLAs. Designed Disaster Recovery (DR) testing modules to ensure business continuity and meet strict regional regulatory requirements.
+* **Platform Engineering & CI/CD:** Upgraded the core IaC ecosystem by implementing Terragrunt and CloudFormation over 50 existing Terraform modules, driving developer self-service. Built robust automated CI/CD pipelines (AWS CodeBuild, CodePipeline, GitHub Actions) to streamline service delivery. Engineered an RPA ecosystem on AWS utilizing Windows Server and UiPath, developing fully automated backup and maintenance workflows.
+* **Cost Optimization & FinOps:** Orchestrated enterprise AWS FinOps initiatives, reducing monthly compute expenditure by ~30% by architecting scalable infrastructure utilizing AWS EC2 Spot Instances and Auto Scaling Groups (ASG). Spearheaded cost optimization by debugging unexpected cost bursts and improving budget attribution.
+* **Security & Compliance:** Bolstered the global security profile by deploying AWS WAF across all public-facing endpoints. Designed granular AWS IAM authorization strategies utilizing resource tagging to enforce strict least-privilege access across more than 100 multi-tenant accounts.
 
 ### Vidio Dot Com (vidio.com) | DevOps Engineer | July 2019 – July 2020 | Jakarta, On-site
 
-Vidio is one of Southeast Asia's premier OTT video streaming platforms, operating at massive scale and regularly handling traffic spikes exceeding 200,000 Requests Per Second during live broadcast events.
+*Vidio is one of Southeast Asia's premier OTT video streaming platforms, operating at massive scale and regularly handling traffic spikes exceeding 200,000 Requests Per Second during live broadcast events.*
 
-* **Cost Optimization:** Executed a large-scale infrastructure migration from AWS to GCP. Reduced cloud billing by ~30% by rightsizing Linux server workloads and engineering fault-tolerant architectures utilizing Google Compute Engine preemptible instances.
-* **Performance Efficiency:** Managed Akamai CDN and Varnish Cache configurations to ensure high-availability video streaming handling over 200,000 RPS. Maintained Thumbor image processing servers for dynamic content delivery.
-* **Operational Excellence:** Automated infrastructure provisioning and configuration management using Jenkins and Ansible. Upgraded core data pipelines by migrating Apache Airflow to Python 3 to streamline workflows.
-* **Reliability & Observability:** Integrated Datadog with a centralized ELK stack to provide full-stack visibility into distributed environments, accelerating incident response and drastically reducing MTTR.
-* **Developer Experience (DevEx):** Championed internal developer productivity by standardizing and optimizing local Vagrant environments, successfully reducing local provisioning times by ~30 minutes and removing workflow friction for the software engineering teams.
-* **Security:** Implemented Google Cloud Armor to secure public web services against external threats and enforced strict geo-blocking policies.
+* **Developer Experience (DevEx) & Platform:** Championed developer self-service and productivity by standardizing local Vagrant environments (reducing provisioning by ~30 minutes) and automating dedicated infrastructure for R&D prototyping. Mentored junior engineers and promoted best practices through pair programming and infrastructure code reviews.
+* **Operational Excellence & CI/CD:** Architected scalable CI/CD pipelines utilizing Jenkins, Ansible, and Spinnaker to automate build, test, and deployment processes. Improved deployment automation workflows, significantly increasing release frequency while reducing rollback incidents.
+* **Cost Optimization & FinOps:** Executed a complex large-scale infrastructure migration from AWS to GCP for cost reduction. Reduced cloud billing by ~30% by rightsizing Linux server workloads and engineering fault-tolerant architectures utilizing Google Compute Engine preemptible instances.
+* **Performance Efficiency & Edge Delivery:** Deployed and managed multi-CDN architectures utilizing Akamai and Google CDN to support large-scale, low-latency video streaming. Maintained Varnish Cache and Thumbor image processing servers to ensure high availability during traffic surges exceeding 200,000 RPS.
+* **Capacity Planning & Load Testing:** Orchestrated large-scale, automated load testing simulating massive concurrent user connections for high-profile live broadcast events, proactively mitigating infrastructure bottlenecks to ensure zero-downtime.
+* **Reliability (SRE) & Observability:** Integrated Datadog with a centralized ELK stack to provide full-stack visibility. Configured complex multi-line log parsing for Ruby on Rails applications, enhancing log readability, system monitoring, and drastically reducing MTTR during incident response.
+* **Security & Governance:** Implemented Google Cloud Armor to secure public web services against external threats and enforced strict geo-blocking policies.
 
 ### Aplikasi Pesan Indonesia - BBM | DevOps Engineer | November 2018 – July 2019 | Jakarta, On-site
 
-Aplikasi Pesan Indonesia (BBM) operated one of the most widely used messaging and digital ecosystem platforms in the country, serving tens of millions of active users.
-* **Performance Efficiency:** Engineered highly scalable data restoration pipelines utilizing Jenkins, Python, and GCP Dataflow to process ~9 GB of Parquet files from GCS and continuous live message streams from Google Pub/Sub directly into Elasticsearch clusters.
-* **Infrastructure:** Automated server provisioning and configuration management using Ansible across Google Cloud Platform (GCP) Virtual Machines, ensuring the underlying stability of a high-throughput messaging ecosystem.
-* **Observability:** Managed a centralized ELK Stack and implemented Datadog monitoring to proactively track the health, logging, and performance of massive Elasticsearch clusters.
-* **Reliability:** Authored critical incident runbooks and participated in high-stakes 24/7 on-call rotations to rapidly triage production outages, ensuring mission-critical messaging uptime and eliminating single points of failure.
+*Aplikasi Pesan Indonesia (BBM) operated one of the most widely used messaging and digital ecosystem platforms in the country, serving tens of millions of active users.*
+
+* **Platform Infrastructure & CI/CD:** Managed robust CI/CD pipelines using Jenkins to streamline automated code deployments to production. Authored and maintained Infrastructure as Code (IaC) utilizing Ansible across Google Cloud Platform (GCP) Virtual Machines, ensuring the underlying stability of a high-throughput messaging ecosystem.
+* **Performance Efficiency & Data Engineering:** Engineered highly scalable data restoration pipelines utilizing Jenkins, Python, and GCP Dataflow to process ~9 GB of Parquet files from GCS and continuous live message streams from Google Pub/Sub directly into massive Elasticsearch clusters.
+* **Observability & Documentation:** Managed a centralized ELK Stack and implemented Datadog monitoring to proactively track cluster health. Authored comprehensive, detailed technical documentation for the logging architecture to ensure seamless adoption and knowledge transfer across engineering teams.
+* **Incident Response (SRE):** Authored critical incident runbooks and participated in high-stakes 24/7 on-call rotations utilizing Opsgenie. Rapidly triaged production outages, eliminating single points of failure and maintaining strict Service-Level Objectives (SLOs) for mission-critical messaging uptime.
 
 ### Jublia (jublia.com) | Software Engineer | February 2018 – November 2018 | Singapore, Remote
 
-Jublia is a Singapore-based event technology company that provides matchmaking and networking platforms for global B2B conferences.
-* **Software Architecture & Backend:** Engineered a custom Python application dispatcher capable of dynamically mapping URL prefixes to dedicated Flask micro-applications, significantly improving routing modularity. Modernized legacy systems by porting monolithic PHP web applications to a Flask stack and executing a critical core upgrade from Python 2 to Python 3.
-* **Data Engineering & Integration:** Architected automated, two-way data synchronization pipelines utilizing Python to ensure seamless real-time data integrity between Google Spreadsheets and backend MySQL databases to provide alternative familiar interface for customers.
+*Jublia is a Singapore-based event technology company that provides matchmaking and networking platforms for global B2B conferences.*
+
+* **Software Architecture & Backend:** Engineered a custom Python application dispatcher capable of dynamically mapping URL prefixes to dedicated Flask micro-applications to support complex, multi-tenant client environments. Modernized legacy systems by porting monolithic PHP web applications to a Flask stack and executing a critical core upgrade from Python 2 to Python 3.
+* **Data Engineering & Integration:** Architected automated, two-way data synchronization pipelines utilizing Python to ensure seamless real-time data integrity between Google Spreadsheets and backend MySQL databases, streamlining reporting workflows and providing an alternative, familiar interface for customers.
+* **Cross-Functional Collaboration:** Partnered directly with the Customer Success team to rapidly troubleshoot and resolve platform issues, delivering fast turnaround times and significantly boosting customer satisfaction during live B2B events.
 * **Operational Excellence & Testing:** Authored comprehensive `unittest` suites and automated browser tests for distributed Flask applications. Engineered robust GitLab CI pipelines to enforce automated testing logic, accelerating safe deployment cycles to production Ubuntu servers.
 * **Mentorship & Leadership:** Mentored intern software engineers, providing technical guidance on Python backend development and CI/CD best practices to accelerate their onboarding and impact.
 
 ### Lewatmana Pandu Lalulintas (lewatmana.com) | Software Engineer | March 2015 – September 2017 | Jakarta, On-site
 
-Lewatmana was an early pioneer in smart-city traffic monitoring, processing real-time routing data and camera feeds across a distributed network spanning 5 international cities.
-* **Operational Excellence:** Authored `unittest` and automated browser tests for Django applications utilizing `pytest` and Selenium WebDriver. Engineered GitLab CI pipelines to execute these testing suites within isolated container environments. Automated background processes utilizing Bash scripting and deployed Vagrant to standardize local development workflows.
-* **Reliability:** Deployed Nagios and Cacti to monitor the performance of distributed Python/Django applications and the servers. Managed PostgreSQL database replication systems using SkyTools.
-* **Performance Efficiency:** Executed a major framework upgrade of a Django application from version 1.2-prealpha to 1.9, and optimized Django ORM queries to improve data retrieval speeds.
-* **Database Scalability:** Resolved critical PostgreSQL maximum row limitations by changing to another field type and then synchronizing the ORM table declaration, ensuring continuous high-volume traffic data ingestion without downtime.
-* **Data Processing:** Engineered robust Python backend features to accurately parse, synchronize, and calculate complex timestamp and time-series data across multiple timezones, ensuring strict data integrity for the traffic logging ecosystem.
-* **Data Ingestion & ETL:** Architected Python data ingestion pipelines to automate the bulk import of legacy `.xls` files directly into PostgreSQL. Developed complex parsing logic to dynamically resolve inconsistent file encodings and regional localization formats, preventing database ingestion failures.
+*Lewatmana was an early pioneer in smart-city traffic monitoring, processing real-time routing data and camera feeds across a distributed network spanning 5 international cities.*
+
+* **Operational Excellence & CI/CD:** Engineered GitLab CI pipelines for automated `pytest` and headless browser testing, building custom container images for Selenium WebDriver. Standardized local workflows utilizing Vagrant, and automated routine system tasks via Bash scripting and Cronjobs.
+* **Reliability & Database Scalability:** Managed PostgreSQL database replication utilizing SkyTools to successfully resolve synchronization bottlenecks. Architected robust Python ETL pipelines to ingest legacy `.xls` files into PostgreSQL, developing complex logic to accurately calculate multi-timezone time-series data and resolving critical maximum row limitations.
+* **Performance Efficiency & Observability:** Executed a major framework upgrade of a core Django application (v1.2-prealpha to 1.9) and optimized complex Django ORM queries to significantly accelerate data retrieval speeds. Deployed Nagios and Cacti to monitor the performance of these distributed applications across all 5 international cities.
 
 ### Noosc Global (noosc.co.id) | IT Security Analyst | November 2012 – October 2014 | Jakarta, On-site
 
-Noosc Global is an Indonesian Managed Security Service Provider (MSSP) delivering enterprise-class cybersecurity and network monitoring solutions.
-* **Security:** Monitored and maintained AlienVault Open Source SIEM. Integrated critical log sources and network appliances including Snort, Palo Alto networks, and F5 Firewalls into the SIEM ecosystem to accelerate threat detection.
-* **Operational Excellence:** Configured and aligned enterprise security tooling to enforce and comply with strict client security policies and regulatory frameworks.
+*Noosc Global is an Indonesian Managed Security Service Provider (MSSP) delivering enterprise-class cybersecurity and network monitoring solutions.*
+
+* **Security Governance:** Configured and aligned enterprise security tooling to enforce and comply with strict client security policies and regulatory frameworks.
+* **Operational Excelence:** Monitored and maintained the AlienVault OSSIM platform. Integrated critical log sources and network appliances like Snort, Palo Alto networks, and F5 Firewalls into a centralized monitoring ecosystem to accelerate enterprise threat detection.
 
 ## Education
 ### Universitas Darma Persada, Jakarta
